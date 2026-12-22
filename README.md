@@ -112,5 +112,5 @@
 
 ---
 
-<p align="center"><img src="./studio/signature.svg" width="100%" alt="KOPPELIO / PERSONAL DEV SPACE"></p>
+<p align="center"><img src="./studio/signature-v2.svg" width="100%" alt="KOPPELIO / PERSONAL DEV SPACE"></p>
 <p align="center"><sub>✦ MADE WITH CURIOSITY · KOPPELIO</sub></p>
