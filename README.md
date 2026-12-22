@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./hero.gif" width="100%" alt="Koppelio — анимированный графитово-малиновый баннер. Automation, Analytics, Interfaces.">
+  <img src="./hero-hd.gif" width="100%" alt="Koppelio — анимированный графитово-малиновый баннер. Automation, Analytics, Interfaces.">
 </p>
 
 <h3 align="center">Привет, я Koppelio 👋</h3>
@@ -13,13 +13,13 @@
   &nbsp;·&nbsp;
   <a href="#технологии"><b>Технологии</b></a>
   &nbsp;·&nbsp;
-  <a href="./hero.png">Статичная обложка</a>
+  <a href="./hero-hd.png">Статичная обложка</a>
 </p>
 
 ## Портфолио
 
 <p align="center">
-  <img src="./showcase.png" width="100%" alt="Четыре направления: аналитика, личные инструменты, Windows-приложения и дизайн-система.">
+  <img src="./showcase-hd.png" width="100%" alt="Четыре направления: аналитика, личные инструменты, Windows-приложения и дизайн-система.">
 </p>
 
 | Направление | Что создаю |
